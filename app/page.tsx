@@ -6,22 +6,22 @@ import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
 import Education from "@/components/Education";
 import Contact from "@/components/Contact";
-import ScrollProgress from "@/components/ScrollProgress";
-import ScrollToTop from "@/components/ScrollToTop";
+import TramLine from "@/components/TramLine";
 
 export default function Home() {
   return (
-    <main>
-      <ScrollProgress />
-      <ScrollToTop />
+    <>
       <Navbar />
-      <Hero />
-      <About />
-      <Skills />
-      <Experience />
-      <Projects />
-      <Education />
-      <Contact />
-    </main>
+      <main className="relative overflow-x-clip">
+        <TramLine />
+        <Hero />
+        <About />
+        <Skills />
+        <Experience />
+        <Projects />
+        <Education />
+        <Contact />
+      </main>
+    </>
   );
 }
