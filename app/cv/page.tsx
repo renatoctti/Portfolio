@@ -26,7 +26,7 @@ type Lang = "en" | "pt";
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div className="mb-6 print:mb-5">
-      <h2 className="text-[10px] font-bold uppercase tracking-widest text-[#7c3aed] print:text-purple-700 mb-3 pb-1.5 border-b border-[#2e2e2e] print:border-gray-200">
+      <h2 className="text-[10px] font-bold uppercase tracking-widest text-green print:text-green mb-3 pb-1.5 border-b border-rule print:border-gray-200">
         {title}
       </h2>
       {children}
@@ -37,12 +37,12 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 function SkillGroup({ title, skills }: { title: string; skills: string[] }) {
   return (
     <div>
-      <p className="text-[10px] font-semibold text-[#9ca3af]/50 print:text-gray-400 uppercase tracking-wider mb-2">
+      <p className="text-[10px] font-semibold text-soft print:text-gray-400 uppercase tracking-wider mb-2">
         {title}
       </p>
       <div className="flex flex-wrap gap-1.5">
         {skills.map((s) => (
-          <span key={s} className="text-xs px-2 py-0.5 bg-[#242424] print:bg-gray-100 border border-[#3a3a3a] print:border-gray-200 rounded text-[#9ca3af] print:text-gray-700">
+          <span key={s} className="text-xs px-2 py-0.5 bg-paper print:bg-gray-100 border border-rule print:border-gray-200 rounded text-soft print:text-gray-700">
             {s}
           </span>
         ))}
@@ -58,25 +58,25 @@ export default function CVPage() {
   const c = content[lang];
 
   return (
-    <div className="min-h-screen bg-[#0f0f0f] print:bg-white py-10 px-4 print:py-0 print:px-0">
+    <div className="min-h-screen bg-paper print:bg-white py-10 px-4 print:py-0 print:px-0">
 
       {/* Toolbar */}
-      <div className="max-w-4xl mx-auto mb-5 flex items-center justify-between print:hidden">
-        <Link href="/" className="text-[#9ca3af] text-sm hover:text-white transition-colors flex items-center gap-1.5">
+      <div className="max-w-4xl mx-auto mb-5 flex flex-wrap gap-3 items-center justify-between print:hidden">
+        <Link href="/" className="text-soft text-sm hover:text-green transition-colors flex items-center gap-1.5">
           {c.back}
         </Link>
 
         <div className="flex items-center gap-3">
           {/* Language toggle */}
-          <div className="flex rounded-lg border border-[#2e2e2e] overflow-hidden text-xs font-semibold">
+          <div className="flex border border-rule overflow-hidden text-xs font-semibold">
             {(["en", "pt"] as Lang[]).map((l) => (
               <button
                 key={l}
                 onClick={() => setLang(l)}
                 className={`px-4 py-2 transition-colors duration-200 ${
                   lang === l
-                    ? "bg-[#7c3aed] text-white"
-                    : "text-[#9ca3af] hover:text-white hover:bg-[#2e2e2e]"
+                    ? "bg-ink text-white"
+                    : "text-soft hover:bg-rule"
                 }`}
               >
                 {l.toUpperCase()}
@@ -86,7 +86,7 @@ export default function CVPage() {
 
           <button
             onClick={() => window.print()}
-            className="flex items-center gap-2 px-4 py-2 bg-[#7c3aed] hover:bg-[#6d28d9] text-white rounded-lg transition-colors text-sm font-medium"
+            className="flex items-center gap-2 px-4 py-2 bg-ink hover:bg-green text-white transition-colors text-sm font-medium"
           >
             <Printer size={15} />
             {c.download}
@@ -95,36 +95,36 @@ export default function CVPage() {
       </div>
 
       {/* CV Paper */}
-      <div className="max-w-4xl mx-auto bg-[#1a1a1a] print:bg-white rounded-2xl print:rounded-none shadow-xl print:shadow-none p-10 print:p-8">
+      <div className="max-w-4xl mx-auto bg-white print:bg-white  p-5 sm:p-10 print:p-8">
 
         {/* Header */}
-        <div className="border-b border-[#2e2e2e] print:border-gray-200 pb-5 mb-6">
-          <h1 className="text-3xl font-bold text-white print:text-gray-900 mb-0.5">Renato Cazzoletti</h1>
-          <p className="text-[#a855f7] print:text-purple-700 font-medium text-base mb-4">{c.tagline}</p>
-          <div className="flex flex-wrap gap-x-5 gap-y-1.5 text-xs text-[#9ca3af] print:text-gray-600">
+        <div className="border-b border-rule print:border-gray-200 pb-5 mb-6">
+          <h1 className="text-3xl font-bold text-ink print:text-gray-900 mb-0.5">Renato Cazzoletti</h1>
+          <p className="text-green print:text-green font-medium text-base mb-4">{c.tagline}</p>
+          <div className="flex flex-wrap gap-x-5 gap-y-1.5 text-xs text-soft print:text-gray-600">
             <span className="flex items-center gap-1.5"><Phone size={11} /> +55 (31) 99520-4041</span>
             <span className="flex items-center gap-1.5"><Mail size={11} /> renato.cazzoletti7@gmail.com</span>
             <span className="flex items-center gap-1.5"><MapPin size={11} /> Belo Horizonte, MG — Brazil (UTC-3)</span>
-            <a href="https://linkedin.com/in/renato-cazzoletti" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 hover:text-white print:text-gray-600 transition-colors">
+            <a href="https://linkedin.com/in/renato-cazzoletti" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 hover:text-green print:text-gray-600 transition-colors">
               <LinkedinIcon /> linkedin.com/in/renato-cazzoletti
             </a>
-            <a href="https://github.com/renatoctti" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 hover:text-white print:text-gray-600 transition-colors">
+            <a href="https://github.com/renatoctti" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 hover:text-green print:text-gray-600 transition-colors">
               <GithubIcon /> github.com/renatoctti
             </a>
-            <a href="https://portfolio-jet-nine-lttxmn09s8.vercel.app" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 hover:text-white print:text-gray-600 transition-colors">
-              <Globe size={11} /> portfolio-jet-nine-lttxmn09s8.vercel.app
+            <a href="https://renatocazzoletti.vercel.app" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 hover:text-green print:text-gray-600 transition-colors">
+              <Globe size={11} /> renatocazzoletti.vercel.app
             </a>
           </div>
         </div>
 
         {/* Summary */}
         <Section title={c.summary_title}>
-          <p className="text-xs text-[#9ca3af] print:text-gray-700 leading-relaxed">{c.summary}</p>
+          <p className="text-xs text-soft print:text-gray-700 leading-relaxed">{c.summary}</p>
         </Section>
 
         {/* Skills */}
         <Section title={c.skills_title}>
-          <div className="grid grid-cols-3 gap-5">
+          <div className="grid sm:grid-cols-3 print:grid-cols-3 gap-5">
             {c.skill_groups.map((g) => (
               <SkillGroup key={g.title} title={g.title} skills={g.skills} />
             ))}
@@ -137,16 +137,16 @@ export default function CVPage() {
             <div key={i} className="mb-5 last:mb-0">
               <div className="flex items-start justify-between gap-4 mb-1">
                 <div>
-                  <span className="text-white print:text-gray-900 font-semibold text-sm">{exp.title}</span>
-                  <span className="text-[#7c3aed] print:text-purple-700 font-semibold text-sm"> · {exp.company}</span>
+                  <span className="text-ink print:text-gray-900 font-semibold text-sm">{exp.title}</span>
+                  <span className="text-green print:text-green font-semibold text-sm"> · {exp.company}</span>
                 </div>
-                <span className="text-[#9ca3af] print:text-gray-500 text-xs whitespace-nowrap">{exp.period}</span>
+                <span className="text-soft print:text-gray-500 text-xs whitespace-nowrap">{exp.period}</span>
               </div>
-              <p className="text-[#9ca3af]/60 print:text-gray-400 text-xs mb-2">{exp.location}</p>
+              <p className="text-soft print:text-gray-400 text-xs mb-2">{exp.location}</p>
               <ul className="space-y-1">
                 {exp.bullets.map((b) => (
-                  <li key={b} className="flex items-start gap-2 text-xs text-[#9ca3af] print:text-gray-700 leading-relaxed">
-                    <span className="text-[#7c3aed] print:text-purple-600 mt-0.5 flex-shrink-0">▸</span>
+                  <li key={b} className="flex items-start gap-2 text-xs text-soft print:text-gray-700 leading-relaxed">
+                    <span className="text-green print:text-green mt-0.5 flex-shrink-0">▸</span>
                     {b}
                   </li>
                 ))}
@@ -160,13 +160,13 @@ export default function CVPage() {
           {c.projects.map((p, i) => (
             <div key={i} className="mb-4 last:mb-0">
               <div className="flex items-center gap-2 mb-0.5">
-                <span className="text-white print:text-gray-900 font-semibold text-sm">{p.title}</span>
+                <span className="text-ink print:text-gray-900 font-semibold text-sm">{p.title}</span>
               </div>
-              <p className="text-[#9ca3af]/60 print:text-gray-400 text-xs mb-1.5">{p.subtitle}</p>
+              <p className="text-soft print:text-gray-400 text-xs mb-1.5">{p.subtitle}</p>
               <ul className="space-y-1">
                 {p.bullets.map((b) => (
-                  <li key={b} className="flex items-start gap-2 text-xs text-[#9ca3af] print:text-gray-700 leading-relaxed">
-                    <span className="text-[#7c3aed] print:text-purple-600 mt-0.5 flex-shrink-0">▸</span>
+                  <li key={b} className="flex items-start gap-2 text-xs text-soft print:text-gray-700 leading-relaxed">
+                    <span className="text-green print:text-green mt-0.5 flex-shrink-0">▸</span>
                     {b}
                   </li>
                 ))}
@@ -181,10 +181,10 @@ export default function CVPage() {
             {c.education.map((e, i) => (
               <div key={i} className="flex items-start justify-between gap-4">
                 <div>
-                  <p className="text-white print:text-gray-900 font-semibold text-sm">{e.degree}</p>
-                  <p className="text-[#9ca3af]/70 print:text-gray-500 text-xs">{e.school}</p>
+                  <p className="text-ink print:text-gray-900 font-semibold text-sm">{e.degree}</p>
+                  <p className="text-soft print:text-gray-500 text-xs">{e.school}</p>
                 </div>
-                <span className="text-[#9ca3af] print:text-gray-500 text-xs whitespace-nowrap">{e.period}</span>
+                <span className="text-soft print:text-gray-500 text-xs whitespace-nowrap">{e.period}</span>
               </div>
             ))}
           </div>
@@ -195,8 +195,8 @@ export default function CVPage() {
           <Section title={c.certs_title}>
             <ul className="space-y-1.5">
               {c.certs.map((cert) => (
-                <li key={cert} className="flex items-start gap-2 text-xs text-[#9ca3af] print:text-gray-700">
-                  <span className="text-[#7c3aed] print:text-purple-600 mt-0.5 flex-shrink-0">▸</span>
+                <li key={cert} className="flex items-start gap-2 text-xs text-soft print:text-gray-700">
+                  <span className="text-green print:text-green mt-0.5 flex-shrink-0">▸</span>
                   {cert}
                 </li>
               ))}
@@ -207,8 +207,8 @@ export default function CVPage() {
             <div className="space-y-1.5">
               {c.langs.map((l) => (
                 <div key={l.lang} className="flex items-center justify-between text-xs">
-                  <span className="text-white print:text-gray-900 font-medium">{l.lang}</span>
-                  <span className="text-[#9ca3af] print:text-gray-500">{l.level}</span>
+                  <span className="text-ink print:text-gray-900 font-medium">{l.lang}</span>
+                  <span className="text-soft print:text-gray-500">{l.level}</span>
                 </div>
               ))}
             </div>

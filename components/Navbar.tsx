@@ -14,7 +14,7 @@ export default function Navbar() {
   useEffect(() => {
     const onScroll = () => {
       setScrolled(window.scrollY > 20);
-      const y = window.scrollY + 100;
+      const y = window.scrollY + window.innerHeight / 2;
       let current = "";
       for (const id of SECTION_IDS) {
         const el = document.getElementById(id);
@@ -39,11 +39,11 @@ export default function Navbar() {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "bg-[#0f0f0f]/90 backdrop-blur-md border-b border-[#2e2e2e]" : "bg-transparent"
+        scrolled || menuOpen ? "bg-paper border-b border-rule" : "bg-transparent"
       }`}
     >
-      <nav className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-        <a href="#" className="text-base font-semibold text-white tracking-tight">
+      <nav className="max-w-[1240px] mx-auto px-5 lg:px-[60px] h-16 flex items-center justify-between">
+        <a href="#" className="text-base font-bold">
           Renato Cazzoletti
         </a>
 
@@ -56,12 +56,12 @@ export default function Navbar() {
                 key={link.href}
                 href={link.href}
                 className={`text-sm transition-colors duration-200 relative pb-0.5 ${
-                  active ? "text-white" : "text-[#9ca3af] hover:text-white"
+                  active ? "font-semibold" : "hover:underline underline-offset-4"
                 }`}
               >
                 {link.label}
                 <span
-                  className="absolute bottom-0 left-0 h-px rounded-full bg-[#7c3aed] transition-all duration-300"
+                  className="absolute bottom-0 left-0 h-[3px] bg-green transition-all duration-300"
                   style={{ width: active ? "100%" : "0%" }}
                 />
               </a>
@@ -73,7 +73,7 @@ export default function Navbar() {
         <div className="flex items-center gap-3">
           <a
             href="/cv"
-            className="text-xs font-semibold px-3 py-1.5 rounded-full border border-[#7c3aed]/40 text-[#a855f7] hover:border-[#7c3aed] hover:text-white transition-all duration-200 hidden md:inline-flex items-center gap-1"
+            className="text-sm font-semibold px-2 py-1.5 hover:underline underline-offset-4 hidden md:inline-flex items-center gap-1"
           >
             CV
           </a>
@@ -82,7 +82,7 @@ export default function Navbar() {
             href="https://github.com/renatoctti"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[#9ca3af] hover:text-white transition-colors duration-200"
+            className="hover:text-green"
             aria-label="GitHub"
           >
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
@@ -92,14 +92,14 @@ export default function Navbar() {
 
           <button
             onClick={toggle}
-            className="text-xs font-semibold px-3 py-1.5 rounded-full border border-[#2e2e2e] text-[#9ca3af] hover:border-[#7c3aed] hover:text-white transition-all duration-200"
+            className="cursor-pointer text-sm font-semibold px-2.5 py-1 border-2 border-ink hover:bg-ink hover:text-white"
           >
             {lang === "en" ? "PT" : "EN"}
           </button>
 
           {/* Mobile hamburger */}
           <button
-            className="md:hidden text-[#9ca3af] hover:text-white"
+            className="md:hidden"
             onClick={() => setMenuOpen((o) => !o)}
             aria-label="Toggle menu"
           >
@@ -124,20 +124,21 @@ export default function Navbar() {
       {/* Mobile menu — animated slide */}
       <div
         className="md:hidden overflow-hidden"
+        inert={!menuOpen}
         style={{
           maxHeight: menuOpen ? "320px" : "0px",
           opacity: menuOpen ? 1 : 0,
           transition: "max-height 0.3s ease-in-out, opacity 0.25s ease-in-out",
         }}
       >
-        <div className="bg-[#1a1a1a] border-b border-[#2e2e2e] px-6 py-4 flex flex-col gap-4">
+        <div className="bg-paper px-5 py-4 flex flex-col gap-4">
           {links.map((link) => (
             <a
               key={link.href}
               href={link.href}
               onClick={() => setMenuOpen(false)}
               className={`text-sm transition-colors ${
-                activeSection === link.id ? "text-white" : "text-[#9ca3af] hover:text-white"
+                activeSection === link.id ? "font-semibold" : ""
               }`}
             >
               {link.label}
