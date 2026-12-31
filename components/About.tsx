@@ -15,7 +15,7 @@ export default function About() {
           <p className="text-soft">{t.about.p2}</p>
         </div>
         <Image
-          src="/photo.jpg"
+          src="/renato.jpg"
           alt="Renato Cazzoletti"
           width={260}
           height={260}
