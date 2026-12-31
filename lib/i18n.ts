@@ -62,6 +62,12 @@ export const translations = {
       vennx_location: "Belo Horizonte, MG",
       vennx_desc:
         "Full-stack developer on SaaS products and internal tools, focused on process automation and applied AI. Built the Opportunity Detector (Teams transcripts synced to HubSpot CRM, 10+ hours/week of manual data entry removed) and DeepMeet (Deepgram, LLMs via OpenRouter, RAG), added deterministic guardrails around an LLM-driven audit workflow, and created a LinkedIn prospecting platform (Python, FastAPI, Celery) handling 500+ leads per month. Delivered 6 REST API integrations (HubSpot, Teams, Deepgram, OpenRouter, Unipile, Supabase).",
+      aes_title: "Backend Developer",
+      aes_company: "Agência Experimental de Software (AES), PUC Minas",
+      aes_period: "March 2024 – January 2025",
+      aes_location: "Belo Horizonte, MG",
+      aes_desc:
+        "Backend developer at the software agency of PUC Minas university, which builds products for clients inside and outside the university. Built the REST API behind the agency's website (Node.js, Express, Prisma, PostgreSQL, MySQL), automated client emails for each stage of a request and containerized the application with Docker. Cut response time by 35% and shipped features that raised landing-page conversion by 22%.",
       camara_title: "Market Research Intern",
       camara_company: "Italian-Brazilian Chamber of Commerce",
       camara_period: "June 2021 – December 2021",
@@ -223,6 +229,12 @@ export const translations = {
       vennx_location: "Belo Horizonte, MG",
       vennx_desc:
         "Desenvolvedor full-stack em produtos SaaS e ferramentas internas, com foco em automação de processos e IA aplicada. Construí o Detector de Oportunidades (transcrições do Teams sincronizadas no HubSpot CRM, eliminando mais de 10 horas semanais de digitação manual) e o DeepMeet (Deepgram, LLMs via OpenRouter, RAG), adicionei guardas determinísticas a um fluxo de auditoria movido por LLM e criei uma plataforma de prospecção no LinkedIn (Python, FastAPI, Celery) com mais de 500 leads por mês. Entreguei 6 integrações via API REST (HubSpot, Teams, Deepgram, OpenRouter, Unipile, Supabase).",
+      aes_title: "Desenvolvedor Back-End",
+      aes_company: "Agência Experimental de Software (AES), PUC Minas",
+      aes_period: "Março de 2024 – Janeiro de 2025",
+      aes_location: "Belo Horizonte, MG",
+      aes_desc:
+        "Desenvolvedor back-end na agência de software da PUC Minas, que cria produtos para clientes de dentro e de fora da universidade. Construí a API REST do site da agência (Node.js, Express, Prisma, PostgreSQL, MySQL), automatizei os e-mails enviados aos clientes em cada etapa do pedido e coloquei a aplicação em contêineres com Docker. Reduzi o tempo de resposta em 35% e entreguei funcionalidades que aumentaram a conversão da landing page em 22%.",
       camara_title: "Estagiário de Pesquisa de Mercado",
       camara_company: "Câmara Ítalo-Brasileira de Comércio",
       camara_period: "Junho de 2021 – Dezembro de 2021",

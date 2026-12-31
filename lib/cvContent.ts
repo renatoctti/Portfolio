@@ -5,7 +5,7 @@ export const cvContent = {
     tagline: "Full-Stack Software Engineer · AI / LLM Applications · TypeScript, Python, React, PostgreSQL, AWS",
     summary_title: "Professional Summary",
     summary:
-      "Full-Stack Software Engineer with almost 2 years of professional experience shipping production systems end to end (TypeScript, Node.js, React, PostgreSQL, AWS) and LLM applications: agents, RAG and evaluation. Currently at One Investimentos, building financial-planning, due-diligence and billing products for a Brazilian wealth advisory firm; previously at Vennx, delivering AI-powered SaaS and automation. B.S. in Software Engineering student at PUC Minas (graduating Jun 2027). Based in Brazil (UTC-3), available for remote roles. Trilingual (Portuguese, Italian, English).",
+      "Full-Stack Software Engineer with 2+ years of professional experience shipping production systems end to end (TypeScript, Node.js, React, PostgreSQL, AWS) and LLM applications: agents, RAG and evaluation. Currently at One Investimentos, building financial-planning, due-diligence and billing products for a Brazilian wealth advisory firm; previously at Vennx, delivering AI-powered SaaS and automation. B.S. in Software Engineering student at PUC Minas (graduating Jun 2027). Based in Brazil (UTC-3), available for remote roles. Trilingual (Portuguese, Italian, English).",
     skills_title: "Technical Skills",
     skill_groups: [
       { title: "Languages", skills: ["TypeScript", "JavaScript", "Python", "Java", "SQL"] },
@@ -40,6 +40,15 @@ export const cvContent = {
           "Designed DeepMeet (Deepgram, LLMs via OpenRouter, RAG), turning 100+ monthly Teams recordings into summaries, action items and business opportunities.",
           "Added deterministic guardrails around an LLM-driven audit workflow so a join that matches zero rows reports 'indeterminate' instead of a false 'compliant', proven non-regressive against 42 existing recipes.",
           "Built 6 REST API integrations (HubSpot, Teams, Deepgram, OpenRouter, Unipile, Supabase) and a LinkedIn prospecting platform (Python, FastAPI, Celery; 500+ leads/month).",
+        ],
+      },
+      {
+        title: "Backend Developer",
+        company: "Agência Experimental de Software (AES), PUC Minas",
+        period: "Mar 2024 – Jan 2025",
+        location: "Belo Horizonte, MG · University software agency serving internal and external clients",
+        bullets: [
+          "Built the REST API behind the agency's website (Node.js, Express, Prisma, PostgreSQL, MySQL, Docker) and an automated client email workflow; cut response time by 35%, and shipped features that raised landing-page conversion by 22%.",
         ],
       },
       {
@@ -108,7 +117,7 @@ export const cvContent = {
     tagline: "Engenheiro de Software Full-Stack · Aplicações de IA / LLM · TypeScript, Python, React, PostgreSQL, AWS",
     summary_title: "Resumo Profissional",
     summary:
-      "Engenheiro de Software Full-Stack com quase 2 anos de experiência profissional entregando sistemas em produção de ponta a ponta (TypeScript, Node.js, React, PostgreSQL, AWS) e aplicações com LLM: agentes, RAG e avaliação. Atualmente na One Investimentos, construindo produtos de planejamento financeiro, due diligence e cobrança para uma assessoria de investimentos brasileira; antes, na Vennx, entregando SaaS com IA e automação. Cursando Engenharia de Software na PUC Minas (conclusão em jun/2027). Moro no Brasil (UTC-3) e estou disponível para vagas remotas. Trilíngue (português, italiano, inglês).",
+      "Engenheiro de Software Full-Stack com mais de 2 anos de experiência profissional entregando sistemas em produção de ponta a ponta (TypeScript, Node.js, React, PostgreSQL, AWS) e aplicações com LLM: agentes, RAG e avaliação. Atualmente na One Investimentos, construindo produtos de planejamento financeiro, due diligence e cobrança para uma assessoria de investimentos brasileira; antes, na Vennx, entregando SaaS com IA e automação. Cursando Engenharia de Software na PUC Minas (conclusão em jun/2027). Moro no Brasil (UTC-3) e estou disponível para vagas remotas. Trilíngue (português, italiano, inglês).",
     skills_title: "Habilidades Técnicas",
     skill_groups: [
       { title: "Linguagens", skills: ["TypeScript", "JavaScript", "Python", "Java", "SQL"] },
@@ -143,6 +152,15 @@ export const cvContent = {
           "Projetou o DeepMeet (Deepgram, LLMs via OpenRouter, RAG), que transforma mais de 100 gravações mensais do Teams em resumos, itens de ação e oportunidades de negócio.",
           "Adicionou guardas determinísticas a um fluxo de auditoria movido por LLM: um cruzamento que não casa nenhuma linha informa 'indeterminado' em vez de um falso 'conforme', com prova de não regressão contra 42 receitas existentes.",
           "Construiu 6 integrações via API REST (HubSpot, Teams, Deepgram, OpenRouter, Unipile, Supabase) e uma plataforma de prospecção no LinkedIn (Python, FastAPI, Celery; mais de 500 leads/mês).",
+        ],
+      },
+      {
+        title: "Desenvolvedor Back-End",
+        company: "Agência Experimental de Software (AES), PUC Minas",
+        period: "Mar 2024 – Jan 2025",
+        location: "Belo Horizonte, MG · Agência de software da universidade, com clientes internos e externos",
+        bullets: [
+          "Construiu a API REST do site da agência (Node.js, Express, Prisma, PostgreSQL, MySQL, Docker) e um fluxo automático de e-mails para clientes; reduziu o tempo de resposta em 35% e entregou funcionalidades que aumentaram a conversão da landing page em 22%.",
         ],
       },
       {
