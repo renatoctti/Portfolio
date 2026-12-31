@@ -5,7 +5,7 @@ export const cvContent = {
     tagline: "Full-Stack Software Engineer · AI / LLM Applications · TypeScript, Python, React, PostgreSQL, AWS",
     summary_title: "Professional Summary",
     summary:
-      "Full-Stack Software Engineer with almost 2 years of professional experience shipping production systems end to end (TypeScript, Node.js, React, PostgreSQL, AWS) and LLM applications: agents, RAG and evaluation. Currently at One Investimentos, building financial-planning, due-diligence and billing products for a Brazilian wealth advisory firm; previously at Vennx, delivering AI-powered SaaS and automation. B.S. in Software Engineering student at PUC Minas (graduating Jun 2027). Based in Brazil (UTC-3), available for remote roles. Trilingual (Portuguese, Italian, English).",
+      "Full-Stack Software Engineer with 2+ years of professional experience shipping production systems end to end (TypeScript, Node.js, React, PostgreSQL, AWS) and LLM applications: agents, RAG and evaluation. Currently at One Investimentos, building financial-planning, due-diligence and billing products for a Brazilian wealth advisory firm; previously at Vennx, delivering AI-powered SaaS and automation. B.S. in Software Engineering student at PUC Minas (graduating Jun 2027). Based in Brazil (UTC-3), available for remote roles. Trilingual (Portuguese, Italian, English).",
     skills_title: "Technical Skills",
     skill_groups: [
       { title: "Languages", skills: ["TypeScript", "JavaScript", "Python", "Java", "SQL"] },
@@ -27,7 +27,7 @@ export const cvContent = {
           "Detailed Flight Plan (financial planning): led the discovery with the product owner (20 open questions, prototype, executable specs) and built it across back end and front end: a split-screen editor with a live preview synced in both directions, an 8-section planning document and a presentation mode that records the time spent on each section.",
           "Corporate due-diligence (KYC) platform: onboards and reviews corporate clients and their shareholders through to committee approval, cross-checking two external data providers, with a risk score, versioned dossiers and role-based access. Designed machine-readable JSON Schemas of its 393 fields so the company's AI assistant can read and edit plan and KYC data.",
           "Built an event-driven SharePoint sync (Microsoft Graph, certificate-based auth) behind a feature flag, and reworked managed-client billing: a configurable cut-off rule, consolidated and partial NFS-e issuance, a late-revenue flag and new columns in the data view used by analytics.",
-          "Spec-first workflow with AI coding agents, ADRs, code review and browser QA: 31 PRs merged in two months, 1,200+ automated tests, CI/CD on AWS.",
+          "Spec-first workflow with AI coding agents, ADRs, code review and browser QA, with 1,200+ automated tests and CI/CD on AWS.",
         ],
       },
       {
@@ -40,6 +40,15 @@ export const cvContent = {
           "Designed DeepMeet (Deepgram, LLMs via OpenRouter, RAG), turning 100+ monthly Teams recordings into summaries, action items and business opportunities.",
           "Added deterministic guardrails around an LLM-driven audit workflow so a join that matches zero rows reports 'indeterminate' instead of a false 'compliant', proven non-regressive against 42 existing recipes.",
           "Built 6 REST API integrations (HubSpot, Teams, Deepgram, OpenRouter, Unipile, Supabase) and a LinkedIn prospecting platform (Python, FastAPI, Celery; 500+ leads/month).",
+        ],
+      },
+      {
+        title: "Backend Developer",
+        company: "Agência Experimental de Software (AES), PUC Minas",
+        period: "Mar 2024 – Jan 2025",
+        location: "Belo Horizonte, MG · University software agency serving internal and external clients",
+        bullets: [
+          "Built the REST API behind the agency's website (Node.js, Express, Prisma, PostgreSQL, MySQL, Docker) and an automated client email workflow; cut response time by 35%, and shipped features that raised landing-page conversion by 22%.",
         ],
       },
       {
@@ -108,7 +117,7 @@ export const cvContent = {
     tagline: "Engenheiro de Software Full-Stack · Aplicações de IA / LLM · TypeScript, Python, React, PostgreSQL, AWS",
     summary_title: "Resumo Profissional",
     summary:
-      "Engenheiro de Software Full-Stack com quase 2 anos de experiência profissional entregando sistemas em produção de ponta a ponta (TypeScript, Node.js, React, PostgreSQL, AWS) e aplicações com LLM: agentes, RAG e avaliação. Atualmente na One Investimentos, construindo produtos de planejamento financeiro, due diligence e cobrança para uma assessoria de investimentos brasileira; antes, na Vennx, entregando SaaS com IA e automação. Cursando Engenharia de Software na PUC Minas (conclusão em jun/2027). Moro no Brasil (UTC-3) e estou disponível para vagas remotas. Trilíngue (português, italiano, inglês).",
+      "Engenheiro de Software Full-Stack com mais de 2 anos de experiência profissional entregando sistemas em produção de ponta a ponta (TypeScript, Node.js, React, PostgreSQL, AWS) e aplicações com LLM: agentes, RAG e avaliação. Atualmente na One Investimentos, construindo produtos de planejamento financeiro, due diligence e cobrança para uma assessoria de investimentos brasileira; antes, na Vennx, entregando SaaS com IA e automação. Cursando Engenharia de Software na PUC Minas (conclusão em jun/2027). Moro no Brasil (UTC-3) e estou disponível para vagas remotas. Trilíngue (português, italiano, inglês).",
     skills_title: "Habilidades Técnicas",
     skill_groups: [
       { title: "Linguagens", skills: ["TypeScript", "JavaScript", "Python", "Java", "SQL"] },
@@ -130,7 +139,7 @@ export const cvContent = {
           "Plano de Voo Detalhado (planejamento financeiro): conduziu o levantamento com a PO (20 dúvidas, protótipo, especificações executáveis) e construiu em back end e front end: editor em tela dividida com prévia ao vivo sincronizada nos dois sentidos, documento de planejamento com 8 seções e modo apresentação que registra o tempo gasto em cada seção.",
           "Plataforma de due diligence (KYC) corporativa: faz o onboarding e a revisão de clientes corporativos e seus sócios até a aprovação em comitê, cruzando dois provedores externos, com pontuação de risco, dossiês versionados e acesso por perfil. Projetou JSON Schemas legíveis por máquina dos seus 393 campos para o assistente de IA da empresa ler e editar dados do plano e do KYC.",
           "Construiu uma sincronização com o SharePoint orientada a eventos (Microsoft Graph, autenticação por certificado) atrás de feature flag e reformulou a cobrança de clientes gerenciados: regra de corte configurável, emissão de NFS-e consolidada e parcial, sinalização de receita atrasada e novas colunas na view de dados do analytics.",
-          "Fluxo com especificação primeiro, agentes de IA, ADRs, code review e QA no navegador: 31 PRs mesclados em dois meses, mais de 1.200 testes automatizados, CI/CD na AWS.",
+          "Fluxo com especificação primeiro, agentes de IA, ADRs, code review e QA no navegador, com mais de 1.200 testes automatizados e CI/CD na AWS.",
         ],
       },
       {
@@ -143,6 +152,15 @@ export const cvContent = {
           "Projetou o DeepMeet (Deepgram, LLMs via OpenRouter, RAG), que transforma mais de 100 gravações mensais do Teams em resumos, itens de ação e oportunidades de negócio.",
           "Adicionou guardas determinísticas a um fluxo de auditoria movido por LLM: um cruzamento que não casa nenhuma linha informa 'indeterminado' em vez de um falso 'conforme', com prova de não regressão contra 42 receitas existentes.",
           "Construiu 6 integrações via API REST (HubSpot, Teams, Deepgram, OpenRouter, Unipile, Supabase) e uma plataforma de prospecção no LinkedIn (Python, FastAPI, Celery; mais de 500 leads/mês).",
+        ],
+      },
+      {
+        title: "Desenvolvedor Back-End",
+        company: "Agência Experimental de Software (AES), PUC Minas",
+        period: "Mar 2024 – Jan 2025",
+        location: "Belo Horizonte, MG · Agência de software da universidade, com clientes internos e externos",
+        bullets: [
+          "Construiu a API REST do site da agência (Node.js, Express, Prisma, PostgreSQL, MySQL, Docker) e um fluxo automático de e-mails para clientes; reduziu o tempo de resposta em 35% e entregou funcionalidades que aumentaram a conversão da landing page em 22%.",
         ],
       },
       {

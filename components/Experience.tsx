@@ -27,6 +27,15 @@ export default function Experience() {
       current: false,
     },
     {
+      title: t.experience.aes_title,
+      company: t.experience.aes_company,
+      period: t.experience.aes_period,
+      location: t.experience.aes_location,
+      description: t.experience.aes_desc,
+      tags: ["Node.js", "Express", "Prisma", "PostgreSQL", "MySQL", "Docker"],
+      current: false,
+    },
+    {
       title: t.experience.camara_title,
       company: t.experience.camara_company,
       period: t.experience.camara_period,

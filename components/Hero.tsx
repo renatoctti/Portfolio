@@ -73,7 +73,6 @@ export default function Hero() {
     return () => clearTimeout(timer);
   }, []);
 
-  const projects  = useCounter(31, 1400, ready);
   const languages = useCounter(4, 1000, ready);
   const roles = t.hero.roles as string[];
 
@@ -134,21 +133,9 @@ export default function Hero() {
         </div>
 
         {/* Stats */}
-        <div className="animate-fade-in-up delay-600 flex flex-wrap items-center gap-0">
-          {[
-            { value: projects,  suffix: "",  label: t.hero.stat_projects },
-            { value: languages, suffix: "",  label: t.hero.stat_languages },
-          ].map((s, i) => (
-            <div key={s.label} className="flex items-center">
-              <div className={i > 0 ? "px-6" : "pr-6"}>
-                <p className="text-white font-bold text-2xl leading-none tabular-nums">
-                  {s.value}{s.suffix}
-                </p>
-                <p className="text-[#9ca3af] text-xs mt-1">{s.label}</p>
-              </div>
-              {i < 1 && <span className="w-px h-8 bg-[#2e2e2e]" />}
-            </div>
-          ))}
+        <div className="animate-fade-in-up delay-600">
+          <p className="text-white font-bold text-2xl leading-none tabular-nums">{languages}</p>
+          <p className="text-[#9ca3af] text-xs mt-1">{t.hero.stat_languages}</p>
         </div>
       </div>
 
