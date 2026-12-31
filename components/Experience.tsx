@@ -51,7 +51,11 @@ export default function Experience() {
           <div className="max-w-[66ch]">
             <h3 className="text-2xl font-bold leading-tight">{job.company}</h3>
             <p className="mt-1 font-semibold text-green">{job.title}</p>
-            <p className="mt-4 leading-relaxed text-soft">{job.description}</p>
+            <ul className="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-soft marker:text-green">
+              {job.description.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
             <p className="mt-4 text-sm font-medium">{job.tags.join(", ")}</p>
           </div>
         </article>
