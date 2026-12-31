@@ -111,8 +111,8 @@ export default function CVPage() {
             <a href="https://github.com/renatoctti" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 hover:text-green print:text-gray-600 transition-colors">
               <GithubIcon /> github.com/renatoctti
             </a>
-            <a href="https://portfolio-jet-nine-lttxmn09s8.vercel.app" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 hover:text-green print:text-gray-600 transition-colors">
-              <Globe size={11} /> portfolio-jet-nine-lttxmn09s8.vercel.app
+            <a href="https://renatocazzoletti.vercel.app" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 hover:text-green print:text-gray-600 transition-colors">
+              <Globe size={11} /> renatocazzoletti.vercel.app
             </a>
           </div>
         </div>
