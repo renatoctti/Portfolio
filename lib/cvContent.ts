@@ -27,7 +27,7 @@ export const cvContent = {
           "Detailed Flight Plan (financial planning): led the discovery with the product owner (20 open questions, prototype, executable specs) and built it across back end and front end: a split-screen editor with a live preview synced in both directions, an 8-section planning document and a presentation mode that records the time spent on each section.",
           "Corporate due-diligence (KYC) platform: onboards and reviews corporate clients and their shareholders through to committee approval, cross-checking two external data providers, with a risk score, versioned dossiers and role-based access. Designed machine-readable JSON Schemas of its 393 fields so the company's AI assistant can read and edit plan and KYC data.",
           "Built an event-driven SharePoint sync (Microsoft Graph, certificate-based auth) behind a feature flag, and reworked managed-client billing: a configurable cut-off rule, consolidated and partial NFS-e issuance, a late-revenue flag and new columns in the data view used by analytics.",
-          "Spec-first workflow with AI coding agents, ADRs, code review and browser QA: 31 PRs merged in two months, 1,200+ automated tests, CI/CD on AWS.",
+          "Spec-first workflow with AI coding agents, ADRs, code review and browser QA: 70 PRs merged in under four months, 1,200+ automated tests, CI/CD on AWS.",
         ],
       },
       {
@@ -139,7 +139,7 @@ export const cvContent = {
           "Plano de Voo Detalhado (planejamento financeiro): conduziu o levantamento com a PO (20 dúvidas, protótipo, especificações executáveis) e construiu em back end e front end: editor em tela dividida com prévia ao vivo sincronizada nos dois sentidos, documento de planejamento com 8 seções e modo apresentação que registra o tempo gasto em cada seção.",
           "Plataforma de due diligence (KYC) corporativa: faz o onboarding e a revisão de clientes corporativos e seus sócios até a aprovação em comitê, cruzando dois provedores externos, com pontuação de risco, dossiês versionados e acesso por perfil. Projetou JSON Schemas legíveis por máquina dos seus 393 campos para o assistente de IA da empresa ler e editar dados do plano e do KYC.",
           "Construiu uma sincronização com o SharePoint orientada a eventos (Microsoft Graph, autenticação por certificado) atrás de feature flag e reformulou a cobrança de clientes gerenciados: regra de corte configurável, emissão de NFS-e consolidada e parcial, sinalização de receita atrasada e novas colunas na view de dados do analytics.",
-          "Fluxo com especificação primeiro, agentes de IA, ADRs, code review e QA no navegador: 31 PRs mesclados em dois meses, mais de 1.200 testes automatizados, CI/CD na AWS.",
+          "Fluxo com especificação primeiro, agentes de IA, ADRs, code review e QA no navegador: 70 PRs mesclados em menos de quatro meses, mais de 1.200 testes automatizados, CI/CD na AWS.",
         ],
       },
       {
